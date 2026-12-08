@@ -1,6 +1,6 @@
 # PRism: evidence-grounded code review assistant
 
-> **Status: work in progress.** Only the local static-analysis MVP exists. Nothing here has been benchmarked.
+Status: work in progress. The static-analysis MVP and a draft synthetic benchmark exist; the benchmark labels are AI-generated and not human-reviewed. No real-world evaluation has been done.
 
 Research question: *How can code-review suggestions be made more evidence-grounded, useful, and measurable, while controlling false positives?*
 
