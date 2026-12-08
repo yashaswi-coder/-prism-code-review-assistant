@@ -50,7 +50,11 @@ Try `samples/vulnerable_sample.py` (synthetic, deliberately flawed; it is never 
   benchmark (details and caveats in `benchmark/results/static_baseline.md`): precision 14/21, recall 13/19;
   with only medium/high-severity findings, precision 11/11 but recall 10/19. 95% intervals are wide
   (roughly +/-20 points). These are not claims about real code.
-- **Unverified:** behavior on Windows/macOS, other Python versions, browsers, large inputs near the limit, and any real-world codebase.
+- **- ** unverified:** behavior on macOS and other Python versions, large inputs near the limit, and real-world codebases.
+### Local Windows verification (Python 3.12.10)
+- `pytest -q`: 60 passed.
+- Streamlit app started locally; the pasted sample produced 3 Bandit findings and 0 Ruff findings.
+- Other platforms and real-world repositories have not been verified.
 
 ## Known limitations
 - Static analysis yields false positives and false negatives. No findings != safe.
